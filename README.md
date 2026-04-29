@@ -1,24 +1,24 @@
 # 🏷️ OrbitHR - Modern Human Resource Management Platform
 
-## 📊 Metrics
+## 📊 Metrics (100 Virtual Users)
 > [!IMPORTANT]
-> These metrics represent real-time performance and load test results generated using **k6**.
+> These metrics represent high-load performance and stress test results generated using **k6** with 100 concurrent virtual users.
 
 ### 📈 Summary Results
 | Metric | Value | Status |
 | :--- | :--- | :--- |
-| **Total Requests** | 812 | ✅ Passed |
+| **Total Requests** | 8,572 | ✅ Passed |
 | **Success Rate** | 100% | ✅ Passed |
-| **P(95) Response Time** | 4.79 ms | ✅ Passed |
-| **Request Rate** | 23.16 req/s | ✅ Optimal |
-| **Avg Response Time** | 5.75 ms | ✅ Passed |
-| **Max Response Time** | 962.36 ms | ✅ Within Limits |
+| **P(95) Response Time** | 13.08 ms | ✅ Passed |
+| **Request Rate** | 131.26 req/s | ✅ High Performance |
+| **Avg Response Time** | 3.42 ms | ✅ Passed |
+| **Max Response Time** | 151.75 ms | ✅ Stable |
 
 ### 🔍 Detailed Performance Breakdown
-*   **HTTP Request Duration**: Avg: 5.75ms | Median: 1.04ms | P(95): 4.79ms
+*   **HTTP Request Duration**: Avg: 3.42ms | Median: 1.03ms | P(95): 13.08ms
 *   **Infrastructure Checks**: 
-    *   Backend (API): 100% Availability
-    *   Frontend (Vite): 100% Availability
+    *   Backend (API): 100% Availability under high load
+    *   Frontend (Vite): 100% Availability under high load
 *   **Test Thresholds**:
     *   Latency (p95 < 500ms): **PASSED**
     *   Error Rate (< 1%): **PASSED**

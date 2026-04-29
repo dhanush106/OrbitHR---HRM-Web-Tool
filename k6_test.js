@@ -7,17 +7,17 @@ export const options = {
       executor: 'ramping-vus',
       startVUs: 0,
       stages: [
-        { duration: '5s', target: 20 }, // Ramp up to 20 users
-        { duration: '10s', target: 20 }, // Stay at 20 users
-        { duration: '5s', target: 0 },  // Ramp down to 0 users
+        { duration: '10s', target: 50 },  // Ramp up to 50 users
+        { duration: '20s', target: 100 }, // Ramp up to 100 users
+        { duration: '10s', target: 0 },   // Ramp down to 0 users
       ],
       gracefulRampDown: '5s',
     },
     performance_test: {
       executor: 'constant-vus',
-      vus: 10,
-      duration: '10s',
-      startTime: '25s', // Start after load test
+      vus: 100,
+      duration: '20s',
+      startTime: '45s', // Start after load test
     },
   },
   thresholds: {

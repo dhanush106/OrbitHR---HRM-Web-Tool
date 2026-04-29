@@ -1,34 +1,35 @@
-# OrbitHR Performance Metrics
+# OrbitHR Performance Metrics (100 VUs)
 
-This document contains the latest performance and load test results for the OrbitHR system.
+This document contains the latest performance and load test results for the OrbitHR system with an increased load of 100 Virtual Users.
 
 ## Test Configuration
 - **Tool**: k6
 - **Test Types**: Load Test, Performance Test
+- **Virtual Users (VUs)**: 100
 - **Target URL (Backend)**: http://127.0.0.1:5000/
 - **Target URL (Frontend)**: http://127.0.0.1:5173/
 
-## Summary Results (Latest Run)
+## Summary Results (100 VU Run)
 | Metric | Value |
 |--------|-------|
-| **Total Requests** | 812 |
-| **Request Rate** | 23.16 req/s |
+| **Total Requests** | 8572 |
+| **Request Rate** | 131.26 req/s |
 | **Success Rate** | 100% |
 | **Failure Rate** | 0.00% |
-| **Avg Response Time** | 5.75 ms |
-| **P(95) Response Time** | 4.79 ms |
-| **Max Response Time** | 962.36 ms |
-| **Data Received** | 456 kB |
-| **Data Sent** | 60 kB |
+| **Avg Response Time** | 3.42 ms |
+| **P(95) Response Time** | 13.08 ms |
+| **Max Response Time** | 151.75 ms |
+| **Data Received** | 4.8 MB |
+| **Data Sent** | 634 kB |
 
 ## Detailed Metrics
 
 ### HTTP Request Duration
-- **Average**: 5.75ms
-- **Median**: 1.04ms
-- **P(90)**: 3.12ms
-- **P(95)**: 4.79ms
-- **Maximum**: 962.36ms
+- **Average**: 3.42ms
+- **Median**: 1.03ms
+- **P(90)**: 5.15ms
+- **P(95)**: 13.08ms
+- **Maximum**: 151.75ms
 
 ### Checks
 - **Backend status is 200**: 100% success
