@@ -1,5 +1,30 @@
 # 🏷️ OrbitHR - Modern Human Resource Management Platform
 
+## 📊 Metrics
+> [!IMPORTANT]
+> These metrics represent real-time performance and load test results generated using **k6**.
+
+### 📈 Summary Results
+| Metric | Value | Status |
+| :--- | :--- | :--- |
+| **Total Requests** | 812 | ✅ Passed |
+| **Success Rate** | 100% | ✅ Passed |
+| **P(95) Response Time** | 4.79 ms | ✅ Passed |
+| **Request Rate** | 23.16 req/s | ✅ Optimal |
+| **Avg Response Time** | 5.75 ms | ✅ Passed |
+| **Max Response Time** | 962.36 ms | ✅ Within Limits |
+
+### 🔍 Detailed Performance Breakdown
+*   **HTTP Request Duration**: Avg: 5.75ms | Median: 1.04ms | P(95): 4.79ms
+*   **Infrastructure Checks**: 
+    *   Backend (API): 100% Availability
+    *   Frontend (Vite): 100% Availability
+*   **Test Thresholds**:
+    *   Latency (p95 < 500ms): **PASSED**
+    *   Error Rate (< 1%): **PASSED**
+
+---
+
 ## 📖 About the Project
 
 OrbitHR is a complete, production-grade Employee Management & HR Operations System designed to streamline HR workflows, manage employee data, track attendance and leaves, and monitor skill proficiencies. It solves the problem of scattered HR data by providing a unified, dark-themed, highly responsive platform for Admins, Managers, and Employees. 
